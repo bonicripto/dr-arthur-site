@@ -233,6 +233,98 @@ footer .brand-mark{width:50px;height:50px}
 .float-ig svg{width:25px;height:25px}
 @media(max-width:560px){.float-ig{width:50px;height:50px;right:16px}}
 ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--cream)}::-webkit-scrollbar-thumb{background:var(--navy-3);border:2px solid var(--cream);border-radius:8px}
+/* ===== mobile refinement (<=640px) ===== */
+@media(max-width:640px){
+  :root{--pad:20px}
+  html,body{overflow-x:clip}
+  body{font-size:16px;line-height:1.65}
+  .header-in{padding:12px var(--pad);gap:14px}
+  .brand{gap:11px;min-width:0}
+  .brand-mark{width:36px;height:36px}
+  .brand-name b{font-size:.86rem;letter-spacing:.18em}
+  .brand-name span{font-size:.5rem;letter-spacing:.28em}
+  .menu-btn{width:46px;height:46px}
+  .mobile-nav{padding:4px var(--pad) 24px}
+  .mobile-nav a{padding:15px 0;font-size:.78rem}
+  .btn{white-space:normal;text-align:center;min-height:54px;padding:16px 24px;font-size:.94rem}
+  .eyebrow{font-size:.62rem;letter-spacing:.26em;gap:12px}
+  .eyebrow::before,.eyebrow.center::after{width:28px}
+  .hero-in{padding:104px var(--pad) 60px;gap:40px}
+  .hero h1{margin-top:20px;font-size:2.65rem;line-height:1.08}
+  .hero-phrase{margin-top:22px;font-size:1.32rem;line-height:1.4}
+  .hero-intro{margin-top:16px;font-size:1rem}
+  .hero-actions{margin-top:30px;gap:12px}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-meta{margin-top:34px;padding-top:22px;gap:12px}
+  .hero-meta b{font-size:.95rem}
+  .hero-meta span{font-size:.52rem;letter-spacing:.12em}
+  .hero-photo{width:100%;margin:4px 0 8px}
+  .hero-photo::before{inset:-12px -12px auto auto;border-radius:22px}
+  .hero-photo::after{inset:auto auto -12px -12px;border-radius:22px}
+  .hero-photo .ph{border-radius:20px}
+  .hero-photo img{aspect-ratio:4/4.4}
+  .cred{position:relative;left:auto;right:auto;bottom:auto;margin:-34px 12px 0;padding:16px 18px;gap:13px;border-radius:16px}
+  .cred .cred-mark{width:32px;height:32px}
+  .cred .cred-name{font-size:1.14rem}
+  .cred .cred-sub{font-size:.8rem}
+  section{padding:56px 0}
+  .sec-head h2{margin-top:18px;font-size:2rem;line-height:1.16}
+  .sec-head .lead{margin-top:16px;font-size:1rem}
+  .natural-band{padding:40px 0}
+  .natural-band p{font-size:1.55rem;line-height:1.32}
+  .natural-band ul{font-size:.58rem;letter-spacing:.18em;line-height:2}
+  .first-step{padding-top:44px}
+  .first-step-card{padding:28px 22px;border-radius:22px;gap:24px}
+  .first-step-card h2{font-size:1.85rem}
+  .sobre{margin-top:56px}
+  .sobre-grid{gap:40px}
+  .sobre-photo{max-width:none}
+  .sobre-photo img{aspect-ratio:4/4.3}
+  .sobre h2{font-size:2.25rem}
+  .sobre-text{margin-top:20px;font-size:1rem;gap:14px}
+  .valores{margin-top:30px;padding-top:24px;font-size:1.4rem}
+  .valores span:not(:last-child)::after{margin:0 10px}
+  .assinatura{margin-top:32px;gap:18px;flex-wrap:wrap}
+  .assinatura .sig{font-size:2rem}
+  .criterio-panel{margin-top:44px;padding:46px 18px 22px;border-radius:24px}
+  .pillars{gap:34px}
+  .pillar{margin-top:0;padding:44px 22px 30px;border-radius:18px}
+  .pillar h3{font-size:1.35rem}
+  .pillar p{font-size:.95rem}
+  .criterio-note{margin-top:36px;padding:24px 22px;gap:18px;border-radius:18px}
+  .criterio-note .quote{font-size:1.22rem;padding-left:18px;flex-basis:100%}
+  .criterio-note .tag{padding-left:18px;letter-spacing:.24em}
+  .consulta{padding-top:8px}
+  .consulta-card{padding:36px 22px;border-radius:24px}
+  .consulta h2{font-size:2rem}
+  .linhas{margin-top:34px}
+  .linha{grid-template-columns:48px 1fr;gap:16px;padding:22px 0}
+  .linha:hover{padding-left:0}
+  .linha .num{width:40px;height:40px}
+  .linha h3{font-size:1.32rem}
+  .linha .arr{display:none}
+  .cta{padding:60px 0 72px}
+  .cta h2{font-size:2.1rem}
+  .cta-sub{font-size:1.18rem}
+  .cta-actions{margin-top:30px;gap:12px}
+  .cta-actions .btn{flex:1 1 100%}
+  footer{padding:52px 0 40px}
+  .footer-nav{gap:4px 26px;margin-top:32px}
+  .footer-nav a{padding:10px 0}
+  .footer-meta .cities,.footer-meta .crm{letter-spacing:.2em;font-size:.68rem;line-height:1.9}
+  .disclaimer{font-size:.82rem}
+  .float-ig{width:48px;height:48px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+  #quizOverlay{padding:14px;align-items:flex-start;overflow-y:auto}
+  #quizCard{margin:auto;padding:26px 20px;border-radius:20px}
+  #quizCard .kicker{letter-spacing:.2em;font-size:10px;line-height:1.7}
+  #quizCard h2{font-size:1.65rem;margin:10px 0 6px}
+  #quizCard p{margin-bottom:18px;font-size:.94rem}
+  #quizBar{margin-bottom:18px}
+  .quiz-opt{min-height:52px;padding:14px 16px;margin:9px 0;font-size:15.5px;border-radius:12px}
+  #quizSkip{min-height:44px;padding:10px 16px}
+  #quizBack{min-height:44px;padding:10px 0;margin-bottom:6px}
+  .quiz-cta{padding:16px;min-height:54px;display:flex;align-items:center;justify-content:center}
+}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
@@ -472,6 +564,19 @@ footer .brand-mark{width:50px;height:50px}
 #quizSkip{display:block;margin:18px auto 0;background:none;border:none;color:#4C5A6B;text-decoration:underline;cursor:pointer;font-size:14px}
 #quizBack{background:none;border:none;color:#4C5A6B;cursor:pointer;padding:0;margin-bottom:14px;font-size:14px}
 .quiz-cta{display:block;text-align:center;background:#16283F;color:#F8F4EC;padding:17px;border-radius:99px;text-decoration:none;font-weight:700;margin-top:18px}
+
+@media(max-width:640px){
+  #quizOverlay{padding:14px;align-items:flex-start;overflow-y:auto}
+  #quizCard{margin:auto;padding:26px 20px;border-radius:20px}
+  #quizCard .kicker{letter-spacing:.2em;font-size:10px;line-height:1.7}
+  #quizCard h2{font-size:1.65rem;margin:10px 0 6px}
+  #quizCard p{margin-bottom:18px;font-size:.94rem}
+  #quizBar{margin-bottom:18px}
+  .quiz-opt{min-height:52px;padding:14px 16px;margin:9px 0;font-size:15.5px;border-radius:12px}
+  #quizSkip{min-height:44px;padding:10px 16px}
+  #quizBack{min-height:44px;padding:10px 0;margin-bottom:6px}
+  .quiz-cta{padding:16px;min-height:54px;display:flex;align-items:center;justify-content:center}
+}
 </style>
 <div id="quizOverlay" role="dialog" aria-modal="true" aria-label="Candidatura à avaliação">
  <div id="quizCard">
